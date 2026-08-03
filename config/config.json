@@ -4,7 +4,8 @@
     "password": "zsteyugg_dipali",
     "database": "zsteyugg_dipali",
     "host": "scrollosoft.com",
-    "dialect": "mysql"
+    "dialect": "mysql",
+    "port": 3306
   },
   "test": {
     "username": "root",
@@ -14,10 +15,11 @@
     "dialect": "mysql"
   },
   "production": {
-    "username": "root",
-    "password": null,
-    "database": "database_production",
-    "host": "127.0.0.1",
-    "dialect": "mysql"
+    "username": "zsteyugg_dipali",
+    "password": "zsteyugg_dipali",
+    "database": "zsteyugg_dipali",
+    "host": "scrollosoft.com",
+    "dialect": "mysql",
+    "port": 3306
   }
 }
